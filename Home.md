@@ -4,4 +4,3 @@ Software Setup links here (individual pages for dev environment setup including 
 * [mySQL](./mySQL)
 * [Node.js](./nodejs)
 * [Next.js](./nextjs)
-* [test.tlc](./testtlc)
